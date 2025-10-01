@@ -1,3 +1,4 @@
 streamlit
-sentence_transformers
-abacusai 
+abacusai
+python-dotenv
+jsonschema
